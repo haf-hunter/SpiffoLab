@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.12.1 (2026-11-29)
+- **Direct Workshop Mod Updates (Stale Steam Cache Fallback):** When Steam holds back a Workshop download or update lock is enabled, SpiffoLab now downloads the latest mod version directly from Steam into your active profile cleanly and removes temporary staging files automatically.
+- **Guaranteed Local Profile Mod Priority In-Game:** Modern Project Zomboid builds (B41 & B42) launched directly via SpiffoLab now receive `-modfolders mods,steam,workshop` automatically so frozen and directly updated profile mods always take priority over older Steam Workshop cache copies (respecting custom `-modfolders` launch arguments).
+- **Unified Atomic Mod-Root Handling (Multi-Version B42 & `common` Mods):** Fixed update loops, nested `common` subfolders, and partial updates on multi-version Build 42 mods (`42.12`–`42.22`, `common`, dual `41`/`42`, and multi-module Workshop packs), added automatic self-healing for previously nested folders and duplicate markers, improved read-only backup restores, and reduced redundant downloads on multi-module updates.
+- **Reliable Startup Mod Count & Honest Version Display:** Fixed a startup scan race condition that could briefly show wrong active/update counts right after opening SpiffoLab, and ensured the Versions dialog always displays the actual on-disk mod version instead of guessing from online changelogs.
+
 ## v2.12.0 (2026-11-28)
 - **Per-Profile Optimizer Overlays (`PZ_Optimization` / `pzopt`) & Clean Build Switching:** Save `PZ_Optimization` (`pzopt`) setups as lightweight snapshots bound cleanly to individual profiles (`Vanilla` <-> `pzopt`), keep AOT caches separated per profile, automatically back up overwritten game files (`vanilla_originals`), and switch game builds (`42.22.2` <-> `42.21` <-> `B41`) with zero leftover files.
 - **Built-In `PZ_Optimization` Release Browser with 5-Step Security Gate:** Browse and download compatible `pzopt` class archives straight from GitHub (`xD3I/PZ_Optimization`) inside the `TUNING` tab — SpiffoLab never executes third-party scripts and verifies SHA-256 checksums, file types, optional Windows Defender scan, and change previews before importing.

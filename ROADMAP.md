@@ -22,6 +22,8 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Recently Completed
 
+- **v2.12.1 — Direct Workshop Updates, In-Game Mod Priority & Atomic Mod-Root Architecture:** Direct Steam Workshop fallback downloads when the local Steam cache is stale or locked, automatic `-modfolders mods,steam,workshop` priority for modern builds on direct launch so frozen and updated profile mods always load before older Workshop cache copies, unified atomic Mod-Root handling with self-healing for nested `common` and multi-version Build 42 mods, reliable startup scan counts, and honest on-disk version display.
+
 - **v2.12.0 — Per-Profile `PZ_Optimization` (`pzopt`) Overlays & Verified Release Browser:** Lightweight per-profile optimizer snapshots (`Vanilla` <-> `pzopt`) with automatic original file backups, isolated AOT caches, clean cross-build switching without leftovers, built-in `xD3I/PZ_Optimization` GitHub release browser with a 5-step security check (no external script execution), Launcher header quick-jump highlights, dedicated Help Center tutorial, and refreshed screenshots.
 
 - **v2.11.0 — Profile Manager Overhaul, Smart Mod Links & Metric Gradients:** Cleaner **Profile Manager** with prominent **+ New Profile**, collapsible Workshop mod packages, single-card accordion view, hard conflict activation lock, color-coded clickable dependency/conflict links, instant mod refresh on profile switch, silent pre-launch Java cleanup, full JVM tuning & external optimizer opt-out right inside the Profile Wizard, and customizable **2-color (`Low` -> `High`) Live-Metrics chart gradients** in the Custom Theme Studio.
