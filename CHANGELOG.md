@@ -5,6 +5,13 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.13.0 (2026-11-29)
+- **Central Mod-Store & Deduplication:** Store each mod version physically only once (`%USERPROFILE%\Zomboid\spiffolab_mod_store`) and link it into profiles via 0-byte NTFS junctions — keeping full profile isolation while saving dozens of gigabytes across profiles, including one-click deduplication and orphan garbage collection.
+- **Storage & Windows Uninstall Cleanup Wizard:** Inspect all SpiffoLab storage locations with exact folder sizes (`spiffolab_mod_store`, `spiffolab_profiles`, app data, Registry & desktop shortcut), safely materialize Store junctions back into `Zomboid\mods` before cleanup, and trigger the same interactive cleanup choice automatically from Windows *Add or Remove Programs* uninstall (`--uninstall-cleanup`).
+- **Redesigned Profile Manager & Mod Sizes:** Reorganized top bar (`Profile / Build / Java / PZ_opt`), inline mod sizes in the top-right corner of detail views and overview cards, green `Store` indicator badges, and preserved mod version snapshots without clutter.
+- **Non-Blocking Updates, Cancel Support & Close Guard:** Batch updates run off the UI thread with responsive progress indicators, per-task cancellation, close confirmation when background jobs are active, and dynamic preset highlight styling.
+- **Expanded 4-Language Help Center:** Added tutorials for *Central Mod-Store & Deduplication* and the *Storage & Uninstall Cleanup Wizard*, expanded FAQs, and refreshed screenshots across English, German, Spanish, and Portuguese.
+
 ## v2.12.1 (2026-11-29)
 - **Direct Workshop Mod Updates (Stale Steam Cache Fallback):** When Steam holds back a Workshop download or update lock is enabled, SpiffoLab now downloads the latest mod version directly from Steam into your active profile cleanly and removes temporary staging files automatically.
 - **Guaranteed Local Profile Mod Priority In-Game:** Modern Project Zomboid builds (B41 & B42) launched directly via SpiffoLab now receive `-modfolders mods,steam,workshop` automatically so frozen and directly updated profile mods always take priority over older Steam Workshop cache copies (respecting custom `-modfolders` launch arguments).
