@@ -5,9 +5,15 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.14.0 (2026-12-01)
+- **Workshop Discover, Live Search & 1-Click Install:** Browse `For You`, `Popular`, and `Newest` with already-installed mods automatically hidden, search the entire Steam Workshop live (`B42` or `All Builds` with automatic 2/3-width focus), inspect full descriptions, file sizes, and changelogs inline, and install new mods in one click via the Central Mod-Store (automatically enabled in your active profile and ready to toggle in other profiles).
+- **Smart Workshop Links & Clickable IDs:** Every Workshop ID across the mod list, detail view, and versions dialog — plus the unified **Open in Workshop** button — now opens directly in your Steam client when running, or falls back cleanly to your browser when Steam is closed.
+- **1-Click `PZ_Optimization` Overlay Updates:** Automatic detection of compatible `PZ_Optimization` releases directly in the `TUNING` tab with one-click verified updates and automatic rollback snapshots.
+- **Automatic "Did You Know?" Carousel, Instant Snapshot Deletion & Tutorial 10:** Smooth rotating feature tips carousel (18 tips) on the `START` tab, immediate snapshot deletion confirmation, complete 4-language dialog localization, and a new step-by-step Workshop Discover tutorial with fresh screenshots across EN/DE/ES/PT.
+
 ## v2.13.0 (2026-11-29)
 - **Central Mod-Store & Deduplication:** Store each mod version physically only once (`%USERPROFILE%\Zomboid\spiffolab_mod_store`) and link it into profiles via 0-byte NTFS junctions — keeping full profile isolation while saving dozens of gigabytes across profiles, including one-click deduplication and orphan garbage collection.
-- **Storage & Windows Uninstall Cleanup Wizard:** Inspect all SpiffoLab storage locations with exact folder sizes (`spiffolab_mod_store`, `spiffolab_profiles`, app data, Registry & desktop shortcut), safely materialize Store junctions back into `Zomboid\mods` before cleanup, and trigger the same interactive cleanup choice automatically from Windows *Add or Remove Programs* uninstall (`--uninstall-cleanup`).
+- **Storage & Windows Uninstall Cleanup Wizard:** Inspect all SpiffoLab storage locations with exact folder sizes (`spiffolab_mod_store`, `spiffolab_profiles`, app data, Registry & desktop shortcut), safely materialize Store junctions back into `Zomboid\mods` before cleanup, and trigger the same interactive cleanup choice automatically from Windows *Add or Remove Programs* uninstall.
 - **Redesigned Profile Manager & Mod Sizes:** Reorganized top bar (`Profile / Build / Java / PZ_opt`), inline mod sizes in the top-right corner of detail views and overview cards, green `Store` indicator badges, and preserved mod version snapshots without clutter.
 - **Non-Blocking Updates, Cancel Support & Close Guard:** Batch updates run off the UI thread with responsive progress indicators, per-task cancellation, close confirmation when background jobs are active, and dynamic preset highlight styling.
 - **Expanded 4-Language Help Center:** Added tutorials for *Central Mod-Store & Deduplication* and the *Storage & Uninstall Cleanup Wizard*, expanded FAQs, and refreshed screenshots across English, German, Spanish, and Portuguese.

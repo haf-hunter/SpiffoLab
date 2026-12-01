@@ -7,12 +7,11 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Planned & In Progress
 
-### 1. Enhanced In-Game Crash Protection & Reporting
-- Deeper integration with ZombieBuddy crash protection so prevented in-game crashes are surfaced clearly in the Live Log and Diagnostic Report.
+### 1. Website Refresh (`spiffolab.com`)
+- Update `spiffolab.com` feature sections and screenshots gallery to reflect the latest profile manager, Central Mod-Store, `PZ_Optimization` overlays, and Workshop Discover experience.
 
-### 2. Dynamic "For You" Discovery & Full Workshop Search
-- Expand the "For You" mod showcase from a fixed 6-mod grid to a responsive layout that fills your available screen space cleanly.
-- Upgrade free-text mod search to query the entire Steam Workshop live — not just your locally downloaded mod pool.
+### 2. Enhanced In-Game Crash Protection & Reporting
+- Deeper integration with ZombieBuddy crash protection so prevented in-game crashes are surfaced clearly in the Live Log and Diagnostic Report.
 
 ### 3. Smarter Diagnostic Reports & Share Profiles
 - Redesign the `REPORT` view and exported reports into a crisp summary with expandable detail sections instead of one long wall of data, merging related insights (benchmark, bottleneck cause, engine advice, and mod impact) into cleaner visual cards.
@@ -22,7 +21,8 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Recently Completed
 
-- **v2.13.0 — Central Mod-Store, Storage & Windows Uninstall Wizard & UX Polish:** Central single-instance Mod-Store using 0-byte NTFS junctions across profiles, Storage & Windows Uninstall Cleanup Wizard (`--uninstall-cleanup`) with exact folder sizes and safe junction materialization, redesigned Profile Manager header and top-right mod sizes with `Store` badges, non-blocking batch updates with cancel and close guard, and expanded 4-language Help Center tutorials with updated screenshots.
+- **v2.14.0 — Workshop Discover, Live Search, 1-Click Install, Smart Links & `pzopt` Updates:** All discover tabs (`For You`, `Popular`, `Newest`) hide already-installed mods automatically and backfill new picks, live full-Workshop search (`B42` / `All Builds`) with automatic 2/3 width swap, inline details & changelogs, 1-click central Mod-Store install with immediate active-profile activation, smart **Open in Workshop** links (Steam client when running, browser fallback) with clickable Workshop IDs across the UI, 1-click `PZ_Optimization` overlay updates in `TUNING`, automatic 18-tip "Did You Know?" carousel on `START`, instant snapshot deletion, and Tutorial 10 with fresh screenshots across all 4 languages.
+- **v2.13.0 — Central Mod-Store, Storage & Windows Uninstall Wizard & UX Polish:** Central single-instance Mod-Store using 0-byte NTFS junctions across profiles, Storage & Windows Uninstall Cleanup Wizard with exact folder sizes and safe junction materialization, redesigned Profile Manager header and top-right mod sizes with `Store` badges, non-blocking batch updates with cancel and close guard, and expanded 4-language Help Center tutorials with updated screenshots.
 - **v2.12.1 — Direct Workshop Updates, In-Game Mod Priority & Atomic Mod-Root Architecture:** Direct Steam Workshop fallback downloads when the local Steam cache is stale or locked, automatic `-modfolders mods,steam,workshop` priority for modern builds on direct launch so frozen and updated profile mods always load before older Workshop cache copies, unified atomic Mod-Root handling with self-healing for nested `common` and multi-version Build 42 mods, reliable startup scan counts, and honest on-disk version display.
 
 - **v2.12.0 — Per-Profile `PZ_Optimization` (`pzopt`) Overlays & Verified Release Browser:** Lightweight per-profile optimizer snapshots (`Vanilla` <-> `pzopt`) with automatic original file backups, isolated AOT caches, clean cross-build switching without leftovers, built-in `xD3I/PZ_Optimization` GitHub release browser with a 5-step security check (no external script execution), Launcher header quick-jump highlights, dedicated Help Center tutorial, and refreshed screenshots.
