@@ -50,6 +50,10 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | :---: | :---: | :---: |
 | ![Central Mod-Store & Deduplication](media/mods_deduplicate_ready.png) | ![Storage & Windows Uninstall Cleanup Wizard](media/storage_uninstall_wizard.png) | ![Profile Manager & Inline Mod Sizes](media/profile_manager_overview.png) |
 
+| Profile Wizard Step 1: Target Build & Java | Profile Wizard Step 2: Isolation & Mod Check | Profile Wizard Step 3: Overlays, Presets & Summary |
+| :---: | :---: | :---: |
+| ![Profile Wizard Step 1](media/profiler_step1.png) | ![Profile Wizard Step 2](media/profiler_step2.png) | ![Profile Wizard Step 3](media/profiler_step3.png) |
+
 *Want to explore every feature before installing? Try the live interactive preview directly in your browser at [spiffolab.com](https://spiffolab.com).*
 
 ---

@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.14.1 (2026-12-02)
+- **Live `Pre-Release` Channel (Build `42.23.0-RC1` Ready):** Dedicated `Pre-Release` section at the top of the Game Build Manager with automatic live Steam update checks and direct branch downloads without needing a manual manifest ID — plus reliable active Pre-Release detection so selected Pre-Release builds never reset back to `42.22.2`.
+- **Smarter Profile Wizard Flow (`Build -> Mods -> Tuning`):** Choose your target build (including locally downloaded Pre-Release builds) and Java runtime in Step 1 first, then review mod compatibility matched specifically to that build in Step 2 before finalizing tuning in Step 3.
+- **Clean `Vanilla` & Performance-Preset Isolation:** Selecting `Vanilla (No Overlay)` or a SpiffoLab performance preset (`Balanced` / `Low-Stutter`) in Step 3 now ensures no `pzopt` files, copy prompts, or optimizer warnings leak into clean profiles.
+- **Cleaner Help Center & Fresh Wizard Screenshots:** Removed redundant step number prefixes in interactive Help Center tutorials and updated all 4 Help Center languages with 3 new step-by-step Profile Wizard screenshots.
+
 ## v2.14.0 (2026-12-01)
 - **Workshop Discover, Live Search & 1-Click Install:** Browse `For You`, `Popular`, and `Newest` with already-installed mods automatically hidden, search the entire Steam Workshop live (`B42` or `All Builds` with automatic 2/3-width focus), inspect full descriptions, file sizes, and changelogs inline, and install new mods in one click via the Central Mod-Store (automatically enabled in your active profile and ready to toggle in other profiles).
 - **Smart Workshop Links & Clickable IDs:** Every Workshop ID across the mod list, detail view, and versions dialog — plus the unified **Open in Workshop** button — now opens directly in your Steam client when running, or falls back cleanly to your browser when Steam is closed.
