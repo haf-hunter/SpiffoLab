@@ -20,7 +20,8 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | Steam updates overwrite mods or game builds mid-save | **Auto-Freeze & 1-Click Rollback** — sit out forced updates as long as you want |
 | Digging through thousands of log lines after a crash | **Live Log & Instant Culprit Finder** — see which mod actually caused the crash |
 | Guessing which mod is tanking your FPS or causing stutter | **Live GPU/VRAM Monitor, Mod-Radar & 1-Click Tuning** — spot heavy mods and smooth out stutter |
-| Stuck with one setup and mandatory Steam client | **24 Game Builds, 1-Click Profiles & Offline Mode** — play any build (B19–42.22.2), even without Steam |
+| Stuck with one setup and mandatory Steam client | **24+ Game Builds, 1-Click Profiles & Offline Mode** — play any build (B19–42.23 & Pre-Release), even without Steam |
+| Build 42.23 breaks legacy mods or forces risky manual edits across profiles | **Build 42.23 Traffic Light & Reversible 1-Click Upgrade** — scan active mods, patch safely per profile with automatic rollback snapshots, and keep older builds untouched |
 
 ---
 
@@ -30,9 +31,17 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | :---: | :---: |
 | ![Control Center START Tab](media/start_center.png) | ![Help Center & Topic Cloud](media/help_center.png) |
 
-| Mod Manager, Update Locks & Workshop Discovery | 24 Game Builds (B19–42.22.2) & In-App Downloader |
+| Build 42.23 Compatibility Report & Traffic Light | Reversible 1-Click Mod Upgrade & Config Migration |
 | :---: | :---: |
-| ![Mod Manager & Update Locks](media/mod_manager_overview.png) | ![24 Game Builds & Downloader](media/builds_download.png) |
+| ![Build 42.23 Compatibility Report & Traffic Light](media/build_4223_report.png) | ![Reversible 1-Click Mod Upgrade & Config Migration](media/build_4223_upgrade_dialog.png) |
+
+| Profile Wizard Build 42.23 Auto-Patch | Per-Mod 42.23 Details, Author Notes & Rollback |
+| :---: | :---: |
+| ![Profile Wizard Build 42.23 Auto-Patch](media/build_4223_wizard.png) | ![Per-Mod 42.23 Details, Author Notes & Rollback](media/build_4223_mod_detail.png) |
+
+| Mod Manager, Update Locks & Workshop Discovery | 24+ Game Builds (B19–42.23 & Pre-Release) & In-App Downloader |
+| :---: | :---: |
+| ![Mod Manager & Update Locks](media/mod_manager_overview.png) | ![24+ Game Builds & Downloader](media/builds_download.png) |
 
 | 1-Click Performance Tuning, Overlays & Live GPU/VRAM | Verified `PZ_Optimization` Browser & Security Check | Real-Time Mod-Radar Analytics |
 | :---: | :---: | :---: |
@@ -61,19 +70,20 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 ## Everything in One Place
 
 ### 1. Start Instantly, Protect Your Saves, Manage Mods & Play Any Build
-- **`START` Tab Command Center:** Launch straight into your most recent save with thumbnail preview, automatic profile switching, total available mod-updates link, side-by-side 30s benchmark hardfacts (`Avg FPS`, `1% / 0.1% Low`, `Logic Time`, `CPU / GPU`, `Zombie AI`, `Heap RAM`), 8 Quick Actions, 12 rotating tips, and live Project Zomboid Steam news & Wiki patch notes.
+- **`START` Tab Command Center:** Launch straight into your most recent save with thumbnail preview, automatic profile switching, total available mod-updates link, side-by-side 30s benchmark hardfacts (`Avg FPS`, `1% / 0.1% Low`, `Logic Time`, `CPU / GPU`, `Zombie AI`, `Heap RAM`), 8 Quick Actions, 19 rotating tips, and live Project Zomboid Steam news & Wiki patch notes.
 - **Save & Mod Shield:** Automatically mirrors subscribed Workshop mods locally so surprise Steam updates never break a 200-hour save. Lock individual mods or update safely with automatic pre-update backups.
-- **Play Any Build You Want (24 Builds, 2013–2026):** Stay on Build 42.22.2, roll back to 42.21, or jump back to Build 41 or original 2013 Build 19 right inside the app with a live progress bar — your add-ons stay protected automatically.
+- **Play Any Build You Want (24+ Builds, 2013–2026 & Live `Pre-Release` Channel):** Stay on Build 42.22.2, test Build `42.23` via the dedicated live **`Pre-Release`** channel (`42.23.0-RC1` ready) with direct branch downloads and automatic Steam update checks, roll back to 42.21, or jump back to Build 41 or original 2013 Build 19 right inside the app with a live progress bar — your add-ons stay protected automatically.
+- **Build `42.23` (`ModStorage`) Compatibility Traffic Light & Reversible 1-Click Mod Upgrade:** Target-build-aware compatibility scanning (Green / Yellow / Red) directly inside **Verification / Report** (plus on-demand checks for `42.21` / `42.22` profiles), reversible 1-click and batch `42.23/` overlays strictly isolated to the active profile with automatic **`Pre-42.23-Patch`** rollback snapshots, optional config migration into `mod_storage`, official author-update detection, ready-to-copy Workshop author notes (plus warned Expert ID repair), and automated `42.23` pre-patching right inside the **Profile Wizard**.
 - **1-Click Profile Manager, Central Mod-Store & Conflict Shield:** Switch between isolated modpacks, saves, sandbox presets, and game builds with instant mod-list sync, deduplicate identical mod versions across profiles via 0-byte NTFS junctions to save dozens of GB, inspect inline mod sizes and `Store` badges, clean up or materialize storage in the Storage & Windows Uninstall Wizard, and prevent broken incompatible mod setups automatically.
-- **Play With or Without Steam (`-nosteam`) & Workshop Discovery:** Launch via Steam or offline without Steam, and browse curated Build 42 Workshop picks right inside the launcher.
+- **Play With or Without Steam (`-nosteam`) & Workshop Discovery:** Launch via Steam or offline without Steam, browse curated Build 42 Workshop picks (`For You`, `Popular`, `Newest`) or run a live full-Workshop search with 1-click Central Mod-Store installation, and jump straight to any mod via smart Steam/browser Workshop links.
 
 ### 2. Tune Performance, Switch `PZ_Optimization` Overlays, Spot Lag & Fix Crashes
 - **1-Click Performance Tuning (`TUNING` & Profile Wizard):** Choose *Default (Off)*, *Balanced*, or *Low-Stutter* automatically matched to your PC memory, configure advanced JVM options right during profile creation, get plain-English `options.ini` tips, switch Java runtimes per profile, and jump straight from the Launcher header to highlighted tuning cards.
 - **Per-Profile `PZ_Optimization` (`pzopt`) Overlays & Verified GitHub Browser:** Browse compatible `xD3I/PZ_Optimization` releases inside SpiffoLab, import them through a 5-step security check (SHA-256 verification, strict file filtering, optional Windows Defender scan, zero third-party script execution), switch between `Vanilla` and `pzopt` per profile with automatic backups, and change game builds with zero leftover files.
-- **Live Hardware Monitor (FPS, GPU & VRAM):** Track real-time FPS (Avg, 1% & 0.1% Low), CPU, real graphics card load, dedicated VRAM, memory, and Zombie AI — with clean automatic reset whenever the game closes.
+- **Live Hardware Monitor (FPS, GPU & VRAM):** Track real-time FPS (Avg, 1% & 0.1% Low), CPU, real graphics card load, dedicated VRAM, memory, and Zombie AI via SpiffoLab's Companion Mod with native Build `42.23` `ModStorage` compatibility across all builds — with clean automatic reset whenever the game closes.
 - **Mod-Radar & Collapsible Live Log:** Rank every active mod by frame cost, worst lag spike, and errors, collapse Mod Rank / Lag Spikes or the sidebar for full-width log reading, and separate true crash culprits from innocent follow-up errors in real time.
 - **30-Second Benchmark & Shareable Report:** Run a guided 30-second in-game benchmark, see whether drops come from mods, Zombie AI, chunk loading, or collisions, and export theme-matched HTML reports for Discord or bug tracking.
-- **Built-In Help Center & Interactive Tutorials:** Open contextual guides inline or in a pop-out window with live search, quick-start cards, feature chapters, and 9 step-by-step tutorials with one-click app actions across 4 languages.
+- **Built-In Help Center & Interactive Tutorials:** Open contextual guides inline or in a pop-out window with live search, quick-start cards, feature chapters, and 11 step-by-step tutorials with one-click app actions across 4 languages.
 - **Make Your Own Lab (Custom Theme Studio, Metric Gradients, 80%–150% Scale & App Update Catalog):** Tailor **5 independent UI color layers** plus custom **2-color (`Low` -> `High`) Live-Metrics chart gradients** via curated presets or the native **HSV Color Wheel**, save custom themes, choose fonts and free **`80%–150%` UI scaling** with matching Windows 11 window chrome, browse or roll back signed SpiffoLab releases, and freeze your app version anytime.
 
 ---

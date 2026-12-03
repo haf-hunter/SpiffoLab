@@ -13,19 +13,18 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Planned & In Progress
 
-### 1. Website Refresh (`spiffolab.com`)
-- Update `spiffolab.com` feature sections and screenshots gallery to reflect the latest profile manager, Central Mod-Store, `PZ_Optimization` overlays, Workshop Discover, and Build `42.23` compatibility features.
-
-### 2. Enhanced In-Game Crash Protection & Reporting
+### 1. Enhanced In-Game Crash Protection & Reporting
 - Deeper integration with ZombieBuddy crash protection so prevented in-game crashes are surfaced clearly in the Live Log and Diagnostic Report.
 
-### 3. Smarter Diagnostic Reports & Share Profiles
+### 2. Smarter Diagnostic Reports & Share Profiles
 - Redesign the `REPORT` view and exported reports into a crisp summary with expandable detail sections instead of one long wall of data, merging related insights (benchmark, bottleneck cause, engine advice, and mod impact) into cleaner visual cards.
 - Add purpose-built share profiles — such as a compact **Forum / Performance Comparison** view and a focused **Mod Developer / Bug Report** bundle covering selected mods, interactions, and crash traces.
 
 ---
 
 ## Recently Completed
+
+- **`spiffolab.com` Website Redesign:** Completely rebuilt `spiffolab.com` with auto-themes, live interactive sandbox, updated 2-tier tuning showcase, and Build `42.23` upgrade highlights.
 
 - **v2.15.0 — Build `42.23` (`ModStorage`) Compatibility Traffic Light, Reversible 1-Click Mod Upgrade & Profile Wizard Auto-Patch:** Target-build-aware compatibility scanning (Green / Yellow / Red) directly inside **Verification / Report** (plus on-demand check for `42.21`/`42.22` profiles), reversible 1-click and batch `42.23/` compatibility overlays strictly isolated to the active profile with automatic **`Pre-42.23-Patch`** rollback snapshots, optional config migration into `mod_storage`, official author-update detection, ready-to-copy Workshop author notes (plus warned Expert ID repair), automated `42.23` pre-patching in the **Profile Wizard**, `TelemetrieClient v2.1.7` native `ModStorage` support, and **Tutorial 11** with 4 new screenshots across all 4 languages.
 
