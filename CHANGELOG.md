@@ -5,6 +5,13 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.15.0 (2026-12-03)
+- **Build `42.23` Compatibility Traffic Light (Target-Build Aware):** SpiffoLab CC now scans your mods against Project Zomboid Build `42.23`'s new **`ModStorage`** architecture and Mod-ID validation rules automatically whenever a profile targets `42.23` or `Pre-Release` — while keeping older profiles (`42.21` / `42.22`) clutter-free with an optional on-demand readiness check inside **Verification / Report**.
+- **Reversible 1-Click Mod Upgrade & Profile Isolation:** Yellow mods using legacy file saving can be upgraded individually or in batch (`Patch all safe mods for 42.23`) strictly inside your isolated profile copy — leaving your Steam Workshop cache, Central Mod-Store, and `42.21`/`42.22` profiles untouched, saving an automatic **`Pre-42.23-Patch`** rollback snapshot, optionally migrating existing settings into `mod_storage`, and notifying you as soon as a mod author ships an official Workshop update.
+- **Warned Expert ID Repair & Ready-to-Copy Author Reports:** Red mods highlight exact affected script locations with a 1-click **Copy author note** report and **Notify on Workshop** shortcut, plus an explicitly warned Expert ID-repair option for isolated local `42.23` testing.
+- **Build `42.23` Support in the Profile Wizard & Companion Mod `v2.1.7`:** Creating an isolated `42.23` / `Pre-Release` profile shows per-mod `42.23` readiness badges in Step 2 and can automatically patch your selected 1-click candidates cleanly during profile setup, while `TelemetrieClient v2.1.7` supports `ModStorage` natively and syncs automatically to isolated profiles.
+- **New Build `42.23` Help Center Tutorial & Screenshots:** Added step-by-step **Tutorial 11** (`Prepare mods for Build 42.23`) with 4 fresh screenshots, updated FAQs, and `START` tip across all 4 languages (EN / DE / ES / PT), plus localized report severity badges and consistent yellow warning indicators.
+
 ## v2.14.1 (2026-12-02)
 - **Live `Pre-Release` Channel in Game Build Manager (Ready for `42.23.0-RC1`):** A dedicated `Pre-Release` section now sits permanently at the top of the Game Build Manager. Download the latest Steam `Pre-Release` branch head cleanly into your local archive without hunting for manual manifest IDs, spot new Pre-Release updates right away via a live green indicator badge, and keep your `42.22.2` main game and saves completely untouched.
 - **Test Pre-Release Builds Safely in Isolated Profiles:** Activate or switch to your downloaded `Pre-Release` build anytime and create isolated profiles specifically tailored to it, so you can try out `42.23.0-RC1` alongside your stable saves with zero risk.
