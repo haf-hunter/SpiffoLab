@@ -13,10 +13,14 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Planned & In Progress
 
-### 1. Enhanced In-Game Crash Protection & Reporting
+### 1. Live Storage / SSD Activity Metric & Isolated-Profile Mod-Radar Fix
+- Add a real-time drive/SSD I/O activity card to the Live Metrics strip so you can spot disk bottlenecks during chunk loading and saves.
+- Refine Mod-Radar path attribution so mods running from isolated profiles always show their exact mod name instead of a drive-letter bucket.
+
+### 2. Enhanced In-Game Crash Protection & Reporting
 - Deeper integration with ZombieBuddy crash protection so prevented in-game crashes are surfaced clearly in the Live Log and Diagnostic Report.
 
-### 2. Smarter Diagnostic Reports & Share Profiles
+### 3. Smarter Diagnostic Reports & Share Profiles
 - Redesign the `REPORT` view and exported reports into a crisp summary with expandable detail sections instead of one long wall of data, merging related insights (benchmark, bottleneck cause, engine advice, and mod impact) into cleaner visual cards.
 - Add purpose-built share profiles — such as a compact **Forum / Performance Comparison** view and a focused **Mod Developer / Bug Report** bundle covering selected mods, interactions, and crash traces.
 
