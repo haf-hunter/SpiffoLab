@@ -5,6 +5,11 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.15.2 (2026-12-04)
+- **Live Drive / SSD Metrics:** Added a real-time **Disk I/O (MB/s)** card to the Live Metrics strip (active by default) plus an optional **SSD / Disk (% Active Time)** card (configurable in `Settings -> Live Metrics`), both fully compatible with all 4 themes and the 2-color metric gradient.
+- **Accurate Mod-Radar Attribution in Isolated Profiles:** Mods running from isolated `-cachedir` profiles and the Central Mod-Store now resolve cleanly to their real Mod ID instead of falling back to a `C:` bucket.
+- **Build 42 Depthmap Compatibility for Central Mod-Store:** Mods containing `media/depthmaps/` now link automatically via 0-byte NTFS file hardlinks instead of directory junctions (with automatic self-healing for existing profiles), preventing Build 42 `TileDepthTextures` prefix errors while keeping full storage deduplication.
+
 ## v2.15.1 (2026-12-04)
 - **Multi-Mod Workshop Package Updates & Locks Fixed:** Updating or locking a multi-module Workshop mod (such as *Real Body Shape*) via **Updates & Versions -> Save** now updates or locks all outdated modules of that Workshop package together in one download, automatically heals previously split packages, and clears the entry from the Updates list immediately.
 - **Includes all Build `42.23` (`ModStorage`) highlights from `v2.15.0`:** Target-build-aware `42.23` Compatibility Traffic Light in **Verification / Report** (with optional on-demand check for `42.21` / `42.22` profiles), reversible 1-click and batch mod upgrades strictly isolated per profile with `Pre-42.23-Patch` rollback snapshots, optional settings migration into `mod_storage`, Profile Wizard `42.23` auto-patching, Companion Mod `v2.1.7` native `ModStorage` support, and Help Center **Tutorial 11** across all 4 languages (see `v2.15.0` below for full details).
