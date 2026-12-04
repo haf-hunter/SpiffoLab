@@ -5,6 +5,10 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.15.1 (2026-12-04)
+- **Multi-Mod Workshop Package Updates & Locks Fixed:** Updating or locking a multi-module Workshop mod (such as *Real Body Shape*) via **Updates & Versions -> Save** now updates or locks all outdated modules of that Workshop package together in one download, automatically heals previously split packages, and clears the entry from the Updates list immediately.
+- **Includes all Build `42.23` (`ModStorage`) highlights from `v2.15.0`:** Target-build-aware `42.23` Compatibility Traffic Light in **Verification / Report** (with optional on-demand check for `42.21` / `42.22` profiles), reversible 1-click and batch mod upgrades strictly isolated per profile with `Pre-42.23-Patch` rollback snapshots, optional settings migration into `mod_storage`, Profile Wizard `42.23` auto-patching, Companion Mod `v2.1.7` native `ModStorage` support, and Help Center **Tutorial 11** across all 4 languages (see `v2.15.0` below for full details).
+
 ## v2.15.0 (2026-12-03)
 - **Build `42.23` Compatibility Traffic Light (Target-Build Aware):** SpiffoLab CC now scans your mods against Project Zomboid Build `42.23`'s new **`ModStorage`** architecture and Mod-ID validation rules automatically whenever a profile targets `42.23` or `Pre-Release` — while keeping older profiles (`42.21` / `42.22`) clutter-free with an optional on-demand readiness check inside **Verification / Report**.
 - **Reversible 1-Click Mod Upgrade & Profile Isolation:** Yellow mods using legacy file saving can be upgraded individually or in batch (`Patch all safe mods for 42.23`) strictly inside your isolated profile copy — leaving your Steam Workshop cache, Central Mod-Store, and `42.21`/`42.22` profiles untouched, saving an automatic **`Pre-42.23-Patch`** rollback snapshot, optionally migrating existing settings into `mod_storage`, and notifying you as soon as a mod author ships an official Workshop update.
