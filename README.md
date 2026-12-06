@@ -35,6 +35,10 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | :---: | :---: |
 | ![Build 42.23 Compatibility Report & Traffic Light](media/build_4223_report.png) | ![Reversible 1-Click Mod Upgrade & Config Migration](media/build_4223_upgrade_dialog.png) |
 
+| `ZBB` Header Traffic-Light & `ZBB-SCHUTZ` Live Log Filter | Mod Security Risk Guide & Technical Evidence | Reviewed State & Automatic Update Re-Alerts |
+| :---: | :---: | :---: |
+| ![ZBB Header Traffic Light and Live Log Filter](media/zbb_filter_livelog.png) | ![Mod Security Plain-Language Risk Guide](media/report_critical_mod_unprooved.png) | ![Reviewed State with Automatic Re-Alerts](media/report_critical_mod_prooved.png) |
+
 | Profile Wizard Build 42.23 Auto-Patch | Per-Mod 42.23 Details, Author Notes & Rollback |
 | :---: | :---: |
 | ![Profile Wizard Build 42.23 Auto-Patch](media/build_4223_wizard.png) | ![Per-Mod 42.23 Details, Author Notes & Rollback](media/build_4223_mod_detail.png) |
@@ -70,7 +74,7 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 ## Everything in One Place
 
 ### 1. Start Instantly, Protect Your Saves, Manage Mods & Play Any Build
-- **`START` Tab Command Center:** Launch straight into your most recent save with thumbnail preview, automatic profile switching, total available mod-updates link, side-by-side 30s benchmark hardfacts (`Avg FPS`, `1% / 0.1% Low`, `Logic Time`, `CPU / GPU`, `Zombie AI`, `Heap RAM`), 8 Quick Actions, 19 rotating tips, and live Project Zomboid Steam news & Wiki patch notes.
+- **`START` Tab Command Center:** Launch straight into your most recent save with thumbnail preview, automatic profile switching, total available mod-updates link, side-by-side 30s benchmark hardfacts (`Avg FPS`, `1% / 0.1% Low`, `Logic Time`, `CPU / GPU`, `Zombie AI`, `Heap RAM`), 8 Quick Actions, 21 rotating tips, and live Project Zomboid Steam news & Wiki patch notes.
 - **Save & Mod Shield:** Automatically mirrors subscribed Workshop mods locally so surprise Steam updates never break a 200-hour save. Lock individual mods or update safely with automatic pre-update backups.
 - **Play Any Build You Want (24+ Builds, 2013–2026 & Live `Pre-Release` Channel):** Stay on Build 42.22.2, test Build `42.23` via the dedicated live **`Pre-Release`** channel (`42.23.0-RC1` ready) with direct branch downloads and automatic Steam update checks, roll back to 42.21, or jump back to Build 41 or original 2013 Build 19 right inside the app with a live progress bar — your add-ons stay protected automatically.
 - **Build `42.23` (`ModStorage`) Compatibility Traffic Light & Reversible 1-Click Mod Upgrade:** Target-build-aware compatibility scanning (Green / Yellow / Red) directly inside **Verification / Report** (plus on-demand checks for `42.21` / `42.22` profiles), reversible 1-click and batch `42.23/` overlays strictly isolated to the active profile with automatic **`Pre-42.23-Patch`** rollback snapshots, optional config migration into `mod_storage`, official author-update detection, ready-to-copy Workshop author notes (plus warned Expert ID repair), and automated `42.23` pre-patching right inside the **Profile Wizard**.
@@ -83,7 +87,8 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 - **Live Hardware Monitor (FPS, GPU & VRAM):** Track real-time FPS (Avg, 1% & 0.1% Low), CPU, real graphics card load, dedicated VRAM, memory, and Zombie AI via SpiffoLab's Companion Mod with native Build `42.23` `ModStorage` compatibility across all builds — with clean automatic reset whenever the game closes.
 - **Mod-Radar & Collapsible Live Log:** Rank every active mod by frame cost, worst lag spike, and errors, collapse Mod Rank / Lag Spikes or the sidebar for full-width log reading, and separate true crash culprits from innocent follow-up errors in real time.
 - **30-Second Benchmark & Shareable Report:** Run a guided 30-second in-game benchmark, see whether drops come from mods, Zombie AI, chunk loading, or collisions, and export theme-matched HTML reports for Discord or bug tracking.
-- **Built-In Help Center & Interactive Tutorials:** Open contextual guides inline or in a pop-out window with live search, quick-start cards, feature chapters, and 11 step-by-step tutorials with one-click app actions across 4 languages.
+- **Active Crash Shield & Mod Security Scanning:** Intercepted in-game mod patch errors are neutralized safely and surfaced across the clickable `ZBB` header traffic light, `LIVE LOG` / `MOD-RADAR` (`ZBB-SCHUTZ` filter), and Diagnostic Reports — while pre-launch and runtime mod security checks translate sensitive network, process, or dynamic code behavior into plain-language guidance with persistent **Mark as reviewed** acknowledgements and automatic change alerts on updates.
+- **Built-In Help Center & Interactive Tutorials:** Open contextual guides inline or in a pop-out window with live search, quick-start cards, feature chapters, and 12 step-by-step tutorials with one-click app actions across 4 languages.
 - **Make Your Own Lab (Custom Theme Studio, Metric Gradients, 80%–150% Scale & App Update Catalog):** Tailor **5 independent UI color layers** plus custom **2-color (`Low` -> `High`) Live-Metrics chart gradients** via curated presets or the native **HSV Color Wheel**, save custom themes, choose fonts and free **`80%–150%` UI scaling** with matching Windows 11 window chrome, browse or roll back signed SpiffoLab releases, and freeze your app version anytime.
 
 ---

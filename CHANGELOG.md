@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.16.0 (2026-12-06)
+- **Active Crash Shield & Hook Health Traffic Light (`ZBB`):** Intercepted in-game mod patch errors are now safely contained instead of crashing your session and surfaced clearly across the compact clickable **`ZBB`** header traffic light (Green / Yellow / Red), **`LIVE LOG`**, **`MOD-RADAR`** (both with a dedicated **`ZBB-SCHUTZ`** filter toggle), and Diagnostic Reports — backed by prioritized, crash-shielded hooks in Companion Mod `v2.1.8`.
+- **Mod Security Scanner with Plain-Language Risk Guide:** Scans mods both before launch and at runtime for outbound network calls, external program launches, dynamic code loading, and sensitive OS/JVM access, translating technical patterns into plain-language explanations with detected targets/context and expandable technical evidence. Officially signed upstream `ZombieBuddy` packages and SpiffoLab's own `ZBB` runtime are cryptographically verified to avoid noise, while unsigned or modified forks continue to be scanned in full.
+- **1-Click "Mark as Reviewed" with Update Change Detection:** Acknowledge reviewed mod security findings or hook warnings to silence known alerts, while SpiffoLab automatically re-alerts you if a mod changes on update or triggers new runtime behavior.
+- **Inspection Report Bridge & Help Center Tutorial 12:** Added a direct **Open in Report** button inside **Verification / Report**, made the `DEBUG` filter button optional via **Settings -> Live Log** (hidden by default), localized all remaining inspection notices across all 4 languages, and added step-by-step **Tutorial 12** with 4 screenshots covering crash protection and mod security judging.
+
 ## v2.15.2 (2026-12-04)
 - **Live Drive / SSD Metrics:** Added a real-time **Disk I/O (MB/s)** card to the Live Metrics strip (active by default) plus an optional **SSD / Disk (% Active Time)** card (configurable in `Settings -> Live Metrics`), both fully compatible with all 4 themes and the 2-color metric gradient.
 - **Accurate Mod-Radar Attribution in Isolated Profiles:** Mods running from isolated `-cachedir` profiles and the Central Mod-Store now resolve cleanly to their real Mod ID instead of falling back to a `C:` bucket.

@@ -13,16 +13,15 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Planned & In Progress
 
-### 1. Enhanced In-Game Crash Protection & Reporting
-- Deeper integration with ZombieBuddy crash protection so prevented in-game crashes are surfaced clearly in the Live Log and Diagnostic Report.
-
-### 2. Smarter Diagnostic Reports & Share Profiles
-- Redesign the `REPORT` view and exported reports into a crisp summary with expandable detail sections instead of one long wall of data, merging related insights (benchmark, bottleneck cause, engine advice, and mod impact) into cleaner visual cards.
+### 1. Smarter Diagnostic Reports & Share Profiles
+- Redesign the `REPORT` view and exported reports into a crisp summary with expandable detail sections instead of one long wall of data, merging related insights (benchmark, bottleneck cause, engine advice, mod impact, Pre-Flight inspection findings, and Bytecode Integrity) into cleaner visual cards.
 - Add purpose-built share profiles — such as a compact **Forum / Performance Comparison** view and a focused **Mod Developer / Bug Report** bundle covering selected mods, interactions, and crash traces.
 
 ---
 
 ## Recently Completed
+
+- **v2.16.0 — Crash Shield, Mod Security Scanning & Plain-Language Risk Guide:** Deeper in-game crash protection (`ZBB`) with the clickable header traffic light, `ZBB-SCHUTZ` filters in both `LIVE LOG` and `MOD-RADAR`, static and runtime mod security scanning with plain-language risk explanations, cryptographic framework verification, persistent 1-click **Mark as reviewed** acknowledgements with automatic update change detection, **Open in Report** export bridge, and Help Center **Tutorial 12** across all 4 languages.
 
 - **v2.15.2 — Live Drive / SSD Metrics, Isolated Mod-Radar Fix & Build 42 Depthmap Hardlinks:** Added real-time **Disk I/O (MB/s)** (active by default) and optional **SSD / Disk (% Active Time)** live metrics, fixed Mod-Radar mod attribution for isolated `-cachedir` profiles and the Central Mod-Store, and switched `media/depthmaps/` Store mods automatically to 0-byte NTFS file hardlinks with self-healing for existing profiles.
 
