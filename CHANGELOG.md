@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.18.3 (2026-12-13)
+- **Dismiss Individual Mod Updates (Until a Newer Version Releases):** Skip optional Steam Workshop updates directly from the mod card (**Dismiss update**) or inside **Updates & Versions** (**Dismiss** / **Show again**, shown as `DISMISSED`) without permanently locking updates. Dismissed packages are excluded from your update counter and **Update All**, reappear automatically as soon as a strictly newer Workshop release arrives, and can be restored anytime inside the active **Updates** filter via **X dismissed — Show again**.
+- **Quick Filter for Newly Installed Mods (`New (N)`):** Isolate newly installed mods from Steam Workshop or *For You* in one click, cleanly grouping multi-module Workshop packages so sub-modules are not double-counted. The `NEW` badge behind the mod name clears automatically when you activate or deactivate a mod (including sibling sub-modules), after 7 days, on game launch, or via **Mark as seen**.
+- **Cleaner Launcher Header & Mod Cards:** Moved **Refresh** / **Update All** directly left of **X new updates**, placed the **Report** status button neatly beside **Last scan**, swapped **New (N)** for **X dismissed — Show again** whenever the **Updates** filter is active, and removed duplicate right-hand `NEW`/`TODAY` badges from mod cards.
+- **Help Center & 4-Language Localization:** Updated launcher documentation and all new tooltips and labels across `EN / DE / ES / PT`.
+
 ## v2.18.2 (2026-12-13)
 - **Reliable Profile Switching with `PZ_Optimization` (`pzopt`) & `No Profile`:** `No Profile` now remembers its game build consistently like any other profile. Switching to a profile with a `pzopt` overlay automatically switches to the matching local build backup when available, falls back cleanly to Vanilla (clearing leftover `pzopt` JVM arguments) if a build backup is unavailable, aborts atomically if a build restore fails, and displays all profile-switch notices cleanly across `EN / DE / ES / PT`.
 - **Maximized Startup & Non-Clipping `START` Screen:** SpiffoLab CC now launches maximized by default (with a `1360x860` restored window size) and uses a scrollable, non-overlapping `START` layout so `Continue Last Run`, Session Metrics, `Quick Actions`, `Did You Know?`, and the hero banner remain fully readable even at higher UI scaling or smaller window sizes.
