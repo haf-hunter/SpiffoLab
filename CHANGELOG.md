@@ -5,6 +5,11 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.18.2 (2026-12-13)
+- **Reliable Profile Switching with `PZ_Optimization` (`pzopt`) & `No Profile`:** `No Profile` now remembers its game build consistently like any other profile. Switching to a profile with a `pzopt` overlay automatically switches to the matching local build backup when available, falls back cleanly to Vanilla (clearing leftover `pzopt` JVM arguments) if a build backup is unavailable, aborts atomically if a build restore fails, and displays all profile-switch notices cleanly across `EN / DE / ES / PT`.
+- **Maximized Startup & Non-Clipping `START` Screen:** SpiffoLab CC now launches maximized by default (with a `1360x860` restored window size) and uses a scrollable, non-overlapping `START` layout so `Continue Last Run`, Session Metrics, `Quick Actions`, `Did You Know?`, and the hero banner remain fully readable even at higher UI scaling or smaller window sizes.
+- **Zero Theme Flash & Faster Launch:** Saved custom color themes, font selection, and language are preloaded before the main window renders — removing the brief default-purple flash on startup — and WebView2 panels (`LIVE LOG`, `MOD-RADAR`, `REPORT`, Live Metrics) initialize lazily when opened instead of all at once on launch.
+
 ## v2.18.1 (2026-12-12)
 - **Header Update Pill & Live Download Progress:** Whenever a new SpiffoLab CC release is available, a compact clickable **`Update vX.Y.Z`** pill now appears directly in the top header (right next to the `ZBB` status badge) and remains accessible even if you choose *Later*. Downloading an update now displays live progress (`%` and MB) instead of an indeterminate wait, with a longer network timeout and automatic silent retry.
 - **Spotlight Guide Update Integration (Collision-Free & Abort-Safe):** First-run update prompts no longer collide with the interactive **Spotlight Guide**. The final step of the guide now includes a live update status card (**Update now** / **Check now** / **Up to date**), and if you skip or close the guide early, any pending update prompt follows cleanly right afterward.
