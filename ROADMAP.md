@@ -13,7 +13,16 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Planned & In Progress
 
-### 1. Smaller Incremental In-App Updates
+### 1. Build `42.23` Stable Readiness & Build `41` Preservation
+- Full verification of SpiffoLab's Build `42.23` `mod_storage` compatibility scanner, 1-click patcher, and `TelemetrieClient` against the final `42.23.0` (`RC3` / `RC4` / `Stable`) engine changes, native `renamedFromId` support (`42.23-RC2`) for seamless Mod-ID migration, adding `42.23.0 Stable` to the Game Build Manager alongside verified `Build 41 (41.78.21)` & `42.22.2` archives, plus dedicated Steam Guides for keeping Build 41 / `42.22.2` saves alive and starting smoothly into `42.23`.
+
+### 2. `MOD-RADAR` Toolbar Polish
+- Align the `Clear` button inside the embedded `MOD-RADAR` log view to the exact same position as in `LIVE LOG` (directly left of `INFO`) for consistent navigation.
+
+### 3. Dedicated Server Operator Suite (Live Monitoring, Handling & Mod/Config Distribution)
+- Live server monitoring and operator controls (server logs, tick/TPS and player telemetry, crash/security alerts, and live administration), plus shareable 1-click server bundles distributing required mods, exact load order, target game build, and settings cleanly to players.
+
+### 4. Smaller Incremental In-App Updates
 - Streamline future in-app updates so regular releases only transfer changed files (~3–15 MB) instead of the full desktop runtime bundle.
 
 ---
