@@ -5,6 +5,11 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v2.18.4 (2026-12-13)
+- **Always-Available Live `Pre-Release` Downloads & `Pre-Release (Live)` in Profile Wizard:** The pinned **Pre-Release** card in **Game Builds** now always lets you download the newest Steam `pre-release` branch build (`42.23.0-RC4` and newer) even when older local RC snapshots are already backed up — while keeping all downloaded RC snapshots visible at the top of Build 42. You can also select **Pre-Release (Live)** directly when creating new profiles in the Profile Wizard.
+- **Build `42.23.0-RC4` Compatibility & `renamedFromId` Support:** Verified and updated SpiffoLab CC's Build `42.23` 1-click patcher and scanner against `42.23.0-RC4`'s final `ModStorage` rules — forwarding the directory argument in `listFilesInZomboidLuaDirectory(dir)` fixes, adding automatic `renamedFromId=` writing during Expert Mod-ID repair so mods keep reading existing `mod_storage` data after an ID cleanup, and outputting ready-to-paste `mod.info` snippets for mod authors (`TelemetrieClient v2.1.10` remains 100% compatible).
+- **Consistent `MOD-RADAR` Toolbar & Updated Docs:** Aligned the **`Clear`** button in the embedded `MOD-RADAR` log view directly left of **`INFO`** to match `LIVE LOG`, and updated the 4-language Help Center (`EN / DE / ES / PT`).
+
 ## v2.18.3 (2026-12-13)
 - **Dismiss Individual Mod Updates (Until a Newer Version Releases):** Skip optional Steam Workshop updates directly from the mod card (**Dismiss update**) or inside **Updates & Versions** (**Dismiss** / **Show again**, shown as `DISMISSED`) without permanently locking updates. Dismissed packages are excluded from your update counter and **Update All**, reappear automatically as soon as a strictly newer Workshop release arrives, and can be restored anytime inside the active **Updates** filter via **X dismissed — Show again**.
 - **Quick Filter for Newly Installed Mods (`New (N)`):** Isolate newly installed mods from Steam Workshop or *For You* in one click, cleanly grouping multi-module Workshop packages so sub-modules are not double-counted. The `NEW` badge behind the mod name clears automatically when you activate or deactivate a mod (including sibling sub-modules), after 7 days, on game launch, or via **Mark as seen**.
