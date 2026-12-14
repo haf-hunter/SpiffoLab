@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.0.1 (2026-12-14)
+- **Reverse Pre-Flight Check & Reversible 1-Click `42.22` Compat Patch:** Players downgrading to Build `42.22.2` (or older `42.x` builds) now get an automatic, target-build-aware safety scan in **Verification / Report** that inspects only the folders `<= 42.22` actually loads (ignoring `42.23/` subfolders). Mods using newer `42.23` saving can be patched in one click inside your isolated profile (`Pre-42.22-Compat` rollback snapshot included), broken `renamedFromId` chains trigger targeted warnings only when needed, and hard `42.22` incompatibilities are clearly flagged red.
+- **Build Downgrade Safeguards in Game Builds:** Switching from `42.23+` back to `42.22.2` or `41.78.21` now displays clear save-protection guidance inside **Game Builds** and the launch dialog so older saves are not opened prematurely in `42.23`.
+- **Expanded Spotlight Guide & New `Build & Pre-Flight` Mini-Tour:** Added a dedicated Pre-Flight step to the interactive onboarding walkthrough plus a 3-step `Build & Pre-Flight` mini-tour alongside updated 4-language Help Center guides (`EN / DE / ES / PT`), `START` tips, and refreshed screenshots.
+- **Reliable Delta-Update Anchor & Companion Mod Packaging:** `v3.0.1` establishes the clean base anchor for lightweight ~3–5 MB delta updates (`.sld`) from `v3.0.2+` onward and bundles the Companion Mod cleanly without extra steps.
+
 ## v3.0.0 (2026-12-14)
 - **New `.NET 10` Platform & Universal Installer (`v3.0.0`) with Automatic First-Run Update:** Fresh setups now start straight on `v3.0.0` (`SpiffoLab-Setup.exe`) and automatically check for newer updates on first launch before opening the app. Existing `v2.x` players upgrade cleanly in one click via the built-in updater with no manual reinstall needed.
 - **Lightweight Future Delta Updates (`.sld`):** Regular updates after `v3.0.0` transfer only changed files (~3–5 MB instead of ~150 MB), falling back seamlessly to the full update package whenever required.

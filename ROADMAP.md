@@ -6,8 +6,8 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 ---
 
 > [!NOTE]
-> **NOW AVAILABLE IN `v3.0.0` — `.NET 10` PLATFORM, LIGHTWEIGHT DELTA UPDATES, OFFICIAL BUILD `42.23.0 STABLE` & COMIC-SPIFFO REFRESH**  
-> Upgrade seamlessly in one click, install fresh with automatic First-Run Update Bootstrap, download official Project Zomboid `42.23.0 Stable` alongside verified `41.78.21` & `42.22.2` archives (`25` builds total), and receive ~3–5 MB delta updates (`.sld`) on future releases.
+> **NOW AVAILABLE IN `v3.0.1` — REVERSE PRE-FLIGHT (`<= 42.22`), 1-CLICK `42.22` COMPAT PATCH, DOWNGRADE SAFEGUARDS & `BUILD & PRE-FLIGHT` GUIDE**  
+> Safely switch back to `42.22.2` or `41.78.21` with save-protection warnings, scan mods specifically for `<= 42.22` with a reversible 1-click compat patch (`Pre-42.22-Compat`), explore the new `Build & Pre-Flight` mini-tour, and lock in the clean base anchor for ~3–5 MB `.sld` delta updates from `v3.0.2+`.
 
 ---
 
@@ -23,10 +23,10 @@ Have a feature request or bug report? Open an issue anytime in our [Issue Tracke
 
 ## Recently Completed (Last 3 Milestones)
 
+- **v3.0.1 — Reverse Pre-Flight Check (`<= 42.22`), 1-Click `42.22` Compat Patch, Downgrade Safeguards & `Build & Pre-Flight` Guide:** Added bidirectional `<= 42.22` compatibility scanning (ignoring `42.23/` subfolders, flagging hard limits red, warning only on broken `renamedFromId` chains, and offering a reversible 1-click `42.22` compat patch isolated per profile), build-downgrade save warnings in **Game Builds**, an expanded Spotlight Guide + 3-step `Build & Pre-Flight` mini-tour with refreshed 4-language Help Center docs and screenshots, and the clean base anchor for ~3–5 MB `.sld` delta updates from `v3.0.2+`.
+
 - **v3.0.0 — `.NET 10` Platform, Lightweight Delta Updates, Official Build `42.23.0 Stable` & Comic-Spiffo Refresh (`3856297291`):** Upgraded SpiffoLab CC to `.NET 10 LTS` with a new `v3.0.0` Universal Installer (automatic First-Run Update Bootstrap, `~79.7 MB`) and `.sld` delta updates (~3–5 MB for future releases), added official Project Zomboid `42.23.0 Stable` alongside verified `41.78.21` and `42.22.2` builds (`25` builds total), and refreshed the Companion Mod artwork and Help Center links for Steam Workshop `3856297291`.
 
 - **v2.18.4 — Live `Pre-Release` (`RC4`) Downloads, `42.23.0-RC4` / `renamedFromId` Support & `MOD-RADAR` Polish:** Decoupled the pinned **Pre-Release** Live card from older local RC snapshots so new RCs can always be pulled right away, surfaced `Pre-Release (Live)` directly in the Profile Wizard, updated the Build `42.23` patcher/scanner for `42.23.0-RC4` (`listFilesInZomboidLuaDirectory(dir)` forwarding and `renamedFromId=` in Expert Mod-ID repair and author reports; `TelemetrieClient v2.1.10` verified compatible), and aligned **`Clear`** left of **`INFO`** in `MOD-RADAR`.
 
-- **v2.18.3 — Mod Update Dismiss, `New (N)` Quick Filter & Cleaner Launcher Bar:** Added timestamp-based mod update dismissing across mod cards and `Updates & Versions` (excluding skipped packages until a strictly newer Workshop release arrives, with 1-click restore inside the active `Updates` filter), introduced a package-grouped `New (N)` filter with 7-day expiry and automatic clearing on mod interaction, moved `Refresh` / `Update All` beside updates and `Report` beside `Last scan`, and removed duplicate right-hand `NEW`/`TODAY` mod card badges.
-
-For older milestones (`v1.0.2 – v2.18.2`) and the full version-by-version history, see [CHANGELOG.md](CHANGELOG.md).
+For older milestones (`v1.0.2 – v2.18.3`) and the full version-by-version history, see [CHANGELOG.md](CHANGELOG.md).
