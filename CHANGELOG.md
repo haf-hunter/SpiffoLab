@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.0.0 (2026-12-14)
+- **New `.NET 10` Platform & Universal Installer (`v3.0.0`) with Automatic First-Run Update:** Fresh setups now start straight on `v3.0.0` (`SpiffoLab-Setup.exe`) and automatically check for newer updates on first launch before opening the app. Existing `v2.x` players upgrade cleanly in one click via the built-in updater with no manual reinstall needed.
+- **Lightweight Future Delta Updates (`.sld`):** Regular updates after `v3.0.0` transfer only changed files (~3–5 MB instead of ~150 MB), falling back seamlessly to the full update package whenever required.
+- **Official Build `42.23.0 Stable` Support (25 Archived Game Builds):** Added Project Zomboid `42.23.0 Stable` directly to the Game Build Manager alongside verified `Build 41 (41.78.21)` and `42.22.2` downloads — verified ready against the final `42.23.0` engine release.
+- **Refreshed Comic-Spiffo Visuals & New Steam Workshop Page (`3856297291`):** Updated the Companion Mod preview, posters, and icons with the new Comic-Spiffo artwork and pointed Help Center links across all 4 languages (`EN / DE / ES / PT`) to the new Steam Workshop item (`3856297291`).
+
 ## v2.18.4 (2026-12-13)
 - **Always-Available Live `Pre-Release` Downloads & `Pre-Release (Live)` in Profile Wizard:** The pinned **Pre-Release** card in **Game Builds** now always lets you download the newest Steam `pre-release` branch build (`42.23.0-RC4` and newer) even when older local RC snapshots are already backed up — while keeping all downloaded RC snapshots visible at the top of Build 42. You can also select **Pre-Release (Live)** directly when creating new profiles in the Profile Wizard.
 - **Build `42.23.0-RC4` Compatibility & `renamedFromId` Support:** Verified and updated SpiffoLab CC's Build `42.23` 1-click patcher and scanner against `42.23.0-RC4`'s final `ModStorage` rules — forwarding the directory argument in `listFilesInZomboidLuaDirectory(dir)` fixes, adding automatic `renamedFromId=` writing during Expert Mod-ID repair so mods keep reading existing `mod_storage` data after an ID cleanup, and outputting ready-to-paste `mod.info` snippets for mod authors (`TelemetrieClient v2.1.10` remains 100% compatible).

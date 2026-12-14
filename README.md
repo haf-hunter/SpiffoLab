@@ -4,12 +4,12 @@
 
 # SpiffoLab CC — Your Control Center for Project Zomboid (B41 & B42)
 
-**All your mods, 24 game builds, and instant profile switching — powered by live benchmarks and analysis tools that expose FPS killers in seconds.**  
+**All your mods, 25 game builds, and instant profile switching — powered by live benchmarks and analysis tools that expose FPS killers in seconds.**  
 SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long-term saves from surprise Steam updates, jump between Solo, Testing, and Multiplayer profiles in one click, and pinpoint lagging or crashing mods instead of guessing.
 
 **100% Free Windows Control Center** | **Self-Contained (No Extra Runtimes)** | **No Admin Rights**  
-[![Latest In-App Update](https://img.shields.io/github/v/release/haf-hunter/SpiffoLab?label=Latest%20In-App%20Update&color=7C3AED&style=flat-square)](https://github.com/haf-hunter/SpiffoLab/releases/latest) [![Universal Base Installer](https://img.shields.io/badge/Universal%20Base%20Installer-v2.5.2%20(70.4%20MB)-10B981?style=flat-square)](https://github.com/haf-hunter/SpiffoLab/releases/download/v2.5.2/SpiffoLab-Setup.exe)  
-[**Try the Interactive Demo (spiffolab.com)**](https://spiffolab.com) · [**Download Universal Installer (`SpiffoLab-Setup.exe`)**](https://github.com/haf-hunter/SpiffoLab/releases/download/v2.5.2/SpiffoLab-Setup.exe) · [**Steam Workshop (B41 & B42)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3843642618) · [**VirusTotal Verified**](https://www.virustotal.com/gui/file/2bbc4be8d7c8dc1f27738207eba27e11293b7ec954ac17347c8bf36b4db0ba2b?nocache=1) · [**Changelog**](CHANGELOG.md) · [**Roadmap**](ROADMAP.md)
+[![Latest In-App Update](https://img.shields.io/github/v/release/haf-hunter/SpiffoLab?label=Latest%20In-App%20Update&color=7C3AED&style=flat-square)](https://github.com/haf-hunter/SpiffoLab/releases/latest) [![Universal Base Installer](https://img.shields.io/badge/Universal%20Base%20Installer-v3.0.0%20(79.7%20MB)-10B981?style=flat-square)](https://github.com/haf-hunter/SpiffoLab/releases/download/v3.0.0/SpiffoLab-Setup.exe)  
+[**Try the Interactive Demo (spiffolab.com)**](https://spiffolab.com) · [**Download Universal Installer (`SpiffoLab-Setup.exe`)**](https://github.com/haf-hunter/SpiffoLab/releases/download/v3.0.0/SpiffoLab-Setup.exe) · [**Steam Workshop (B41 & B42)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3856297291) · [**VirusTotal Verified**](https://www.virustotal.com/gui/file/9be061905df665cfa582e70d8ad9a943472d541e04a78325e04608f590ea5f63?nocache=1) · [**Changelog**](CHANGELOG.md) · [**Roadmap**](ROADMAP.md)
 
 ---
 
@@ -20,7 +20,7 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | Steam updates overwrite mods or game builds mid-save | **Auto-Freeze & 1-Click Rollback** — sit out forced updates as long as you want |
 | Digging through thousands of log lines after a crash | **Live Log & Instant Culprit Finder** — see which mod actually caused the crash |
 | Guessing which mod is tanking your FPS or causing stutter | **Live GPU/VRAM Monitor, Mod-Radar & 1-Click Tuning** — spot heavy mods and smooth out stutter |
-| Stuck with one setup and mandatory Steam client | **24+ Game Builds, 1-Click Profiles & Offline Mode** — play any build (B19–42.23 & Pre-Release), even without Steam |
+| Stuck with one setup and mandatory Steam client | **25 Game Builds, 1-Click Profiles & Offline Mode** — keep Build 41 (`41.78.21`), `42.22.2`, and `42.23.0` side by side without Steam Offline Mode |
 | Build 42.23 breaks legacy mods or forces risky manual edits across profiles | **Build 42.23 Traffic Light & Reversible 1-Click Upgrade** — scan active mods, patch safely per profile with automatic rollback snapshots, and keep older builds untouched |
 
 ---
@@ -47,9 +47,9 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | :---: | :---: |
 | ![Profile Wizard Build 42.23 Auto-Patch](media/build_4223_wizard.png) | ![Per-Mod 42.23 Details, Author Notes & Rollback](media/build_4223_mod_detail.png) |
 
-| Mod Manager, Update Locks & Workshop Discovery | 24+ Game Builds (B19–42.23 & Pre-Release) & In-App Downloader |
+| Mod Manager, Update Locks & Workshop Discovery | 25 Game Builds (B19–42.23.0 & Pre-Release) & In-App Downloader |
 | :---: | :---: |
-| ![Mod Manager & Update Locks](media/mod_manager_overview.png) | ![24+ Game Builds & Downloader](media/builds_download.png) |
+| ![Mod Manager & Update Locks](media/mod_manager_overview.png) | ![25 Game Builds & Downloader](media/builds_download.png) |
 
 | 1-Click Performance Tuning, Overlays & Live GPU/VRAM | Verified `PZ_Optimization` Browser & Security Check | Real-Time Mod-Radar Analytics |
 | :---: | :---: | :---: |
@@ -80,7 +80,7 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 ### 1. Start Instantly, Protect Your Saves, Manage Mods & Play Any Build
 - **`START` Tab Command Center & Interactive Spotlight Guide:** Launch straight into your most recent save with thumbnail preview, automatic profile switching, total available mod-updates link, side-by-side benchmark hardfacts (`Avg FPS`, `1% / 0.1% Low`, `Logic Time`, `CPU / GPU`, `Zombie AI`, `Heap RAM`), 8 Quick Actions, 23 rotating tips, live Project Zomboid Steam news & Wiki patch notes, and a 1-click **`Guide`** button to start the interactive Spotlight walkthrough anytime (also launched on first run to pick Beginner vs. Expert mode, language, color theme, scaling, and core tabs).
 - **Save & Mod Shield:** Automatically mirrors subscribed Workshop mods locally so surprise Steam updates never break a 200-hour save. Lock individual mods or update safely with automatic pre-update backups.
-- **Play Any Build You Want (24+ Builds, 2013–2026 & Live `Pre-Release` Channel):** Stay on Build 42.22.2, test Build `42.23` via the dedicated live **`Pre-Release`** channel (`42.23.0-RC1` ready) with direct branch downloads and automatic Steam update checks, roll back to 42.21, or jump back to Build 41 or original 2013 Build 19 right inside the app with a live progress bar — your add-ons stay protected automatically.
+- **Play Any Build You Want (25 Builds, 2013–2026 & Live `Pre-Release` Channel):** Play official **Build `42.23.0 Stable`**, test newer **`Pre-Release`** branch snapshots without overwriting your main setup, or keep **Build `41.78.21`**, **`42.22.2`**, or original 2013 Build 19 archived right inside the app with a live progress bar — no Steam Offline Mode required and your add-ons stay protected automatically.
 - **Build `42.23` (`ModStorage`) Compatibility Traffic Light & Reversible 1-Click Mod Upgrade:** Target-build-aware compatibility scanning (Green / Yellow / Red) directly inside **Verification / Report** (plus on-demand checks for `42.21` / `42.22` profiles), reversible 1-click and batch `42.23/` overlays strictly isolated to the active profile with automatic **`Pre-42.23-Patch`** rollback snapshots, optional config migration into `mod_storage`, official author-update detection, ready-to-copy Workshop author notes (plus warned Expert ID repair), and automated `42.23` pre-patching right inside the **Profile Wizard**.
 - **1-Click Profile Manager, Central Mod-Store & Conflict Shield:** Switch between isolated modpacks, saves, sandbox presets, and game builds with instant mod-list sync, deduplicate identical mod versions across profiles via 0-byte NTFS junctions to save dozens of GB, inspect inline mod sizes and `Store` badges, clean up or materialize storage in the Storage & Windows Uninstall Wizard, and prevent broken incompatible mod setups automatically.
 - **Play With or Without Steam (`-nosteam`) & Workshop Discovery:** Launch via Steam or offline without Steam, browse curated Build 42 Workshop picks (`For You`, `Popular`, `Newest`) or run a live full-Workshop search with 1-click Central Mod-Store installation, and jump straight to any mod via smart Steam/browser Workshop links.
@@ -99,19 +99,19 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 
 ## Quick Download & First-Time Setup (Windows)
 
-> **Two quick steps to the newest version (`v2.5.2` Base Setup + Automatic In-App Update):**  
-> `SpiffoLab-Setup.exe` is the permanent **Universal Base Installer** (`v2.5.2`). It is intentionally never rebuilt so Windows SmartScreen stays trusted. As soon as you open SpiffoLab CC for the first time, simply click **Install Update** in the built-in updater to jump straight to the newest release shown in the live badge above.
+> **Two quick steps to stay always up to date (`v3.0.0` Universal Installer + First-Run Bootstrap & Lightweight Delta Updates):**  
+> `SpiffoLab-Setup.exe` (`v3.0.0`, `.NET 10`) is the permanent **Universal Base Installer**. On first launch after setup, SpiffoLab automatically checks for newer updates before opening the app, and future releases install in seconds via lightweight `.sld` delta updates (~3–5 MB) with automatic `.slupd` fallback.
 
-1. **Install the Permanent Universal Base Installer (`v2.5.2`):**  
-   [**Download Universal Base Installer (`SpiffoLab-Setup.exe`)**](https://github.com/haf-hunter/SpiffoLab/releases/download/v2.5.2/SpiffoLab-Setup.exe)  
+1. **Install the Permanent Universal Base Installer (`v3.0.0`):**  
+   [**Download Universal Base Installer (`SpiffoLab-Setup.exe`)**](https://github.com/haf-hunter/SpiffoLab/releases/download/v3.0.0/SpiffoLab-Setup.exe)  
    Run it once — **no admin rights and no extra runtimes required** (everything is bundled).
-2. **Accept the 1-Click In-App Update on First Launch:**  
-   When SpiffoLab CC starts, it automatically detects the newest release (see the **Latest In-App Update** badge at the top) and installs the signed, encrypted `.slupd` update in one click — so you immediately run the latest version instead of the older base installer build.  
-   **Note:** You never need to download `.slupd` files manually — SpiffoLab's built-in updater handles everything automatically.
+2. **Automatic First-Run Update Check & 1-Click Delta Updates:**  
+   When SpiffoLab CC starts after setup, it automatically checks for newer releases and keeps you current via signed, encrypted `.sld` / `.slupd` updates — while existing `v2.x` installations upgrade in one click directly from inside the app without reinstalling.  
+   **Note:** You never need to download `.sld` or `.slupd` files manually — SpiffoLab's built-in updater handles everything automatically.
 
 ### Security & Verification
-- **Public VirusTotal Scan (`SpiffoLab-Setup.exe`):** [View VirusTotal Report](https://www.virustotal.com/gui/file/2bbc4be8d7c8dc1f27738207eba27e11293b7ec954ac17347c8bf36b4db0ba2b?nocache=1)
-- **SHA-256:** `2bbc4be8d7c8dc1f27738207eba27e11293b7ec954ac17347c8bf36b4db0ba2b`
+- **Public VirusTotal Scan (`SpiffoLab-Setup.exe`):** [View VirusTotal Report](https://www.virustotal.com/gui/file/9be061905df665cfa582e70d8ad9a943472d541e04a78325e04608f590ea5f63?nocache=1)
+- **SHA-256:** `9be061905df665cfa582e70d8ad9a943472d541e04a78325e04608f590ea5f63`
 - **Windows SmartScreen Note:** SpiffoLab is a free indie tool without a corporate certificate. If SmartScreen shows *"Unknown publisher"*, click **More info -> Run anyway**.
 
 ---
