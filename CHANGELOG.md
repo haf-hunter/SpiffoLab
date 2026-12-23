@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.2.0 (2026-12-23)
+- **Guided JRE Assistant With Build-Specific Recommendations:** Find, verify, and download official Java runtimes (SHA-256 checked, live progress) straight from `TUNING`, `Settings -> Launcher`, or Profile Wizard Step 1 (returning straight to Step 1 with your chosen runtime). Era tabs show exact requirements at a glance: **Build `42.13.0+` (incl. `42.23`)** strictly requires Java 25 (**GraalVM 25**, full JVM tuning & `pzopt`); **Build `41.78`** recommends **GraalVM 25**, **Eclipse Temurin 21 LTS** fallback, or **GraalVM 21 LTS** (no `pzopt`); **Retro `B19–B40`** uses **Eclipse Temurin 8** (64-bit for `B34–B40`, 64-/32-bit for `<= B29`).
+- **Retro Build Live Log & Active Process Monitoring (`B19–B40`):** Historical builds like Build 19 now stream console output directly into **`LIVE LOG`** and report real Active status, CPU, RAM, and Disk I/O inside SpiffoLab CC — with automatic safe memory caps for 32-bit Java 8.
+- **Automatic 0-Byte Workshop Upload Sharing for Isolated Profiles:** Mod creators can test and publish directly from any isolated profile without duplicating files. SpiffoLab CC links your central `Workshop` folder into isolated profiles safely with zero extra disk usage (and protects custom folders and deletion).
+- **Help Center Tutorial 15 & Updated Guides Across All 4 Languages:** Added step-by-step **Tutorial 15** with 4 fresh screenshots, a direct **Open JRE Assistant** jump button inside the Help Center, and refreshed Build 19 & Build 41 Java FAQs across `EN / DE / ES / PT`.
+
 ## v3.1.0 (2026-12-16)
 - **All Builds With All Mods — Mod Time Machine, Public Index & Author Archives:** Automatically match and download compatible historical Steam Workshop mod releases for Build `41.78.21`, `<= 42.22`, or `42.23+` right into isolated profiles (using your local `Steam\depotcache` plus the optional 0-byte public metadata index `haf-hunter/SpiffoLab-ModIndex` and read-only GitHub Releases / Nexus Mods author archive links). Restore matching versions in one click with **`Load matching build versions`**, automatically backed up, security-scanned, and isolated to the active profile while hiding mismatched newer-build update alerts.
 - **Workshop Classics Finder & Cross-Build Search:** Browse dedicated **Classics** filters (`B41 only`, `B40 / Retro only`, `Frozen > 1 year`) and search directly across *For You*, *Popular*, and *Newest* with automatic profile build scoping and mismatch protection before installation.
