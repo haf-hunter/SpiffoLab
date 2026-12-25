@@ -5,6 +5,11 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.2.1 (2026-12-25)
+- **Build `42.23+` Central Mod-Store Compatibility Fix (0-Byte NTFS Hardlinks):** All mods linked from the Central Mod-Store into your profiles now use 0-byte NTFS file hardlinks instead of directory junctions — preventing Build `42.23+` prefix errors on mods with tile geometry, depthmaps, or similar assets while keeping zero extra disk usage across profiles.
+- **Automatic Self-Healing for Existing Profiles:** Existing Central Mod-Store links in your profiles are converted automatically on scan or game launch with no manual steps required.
+- **Safe Rollbacks, Updates & Storage Cleanup:** Mod version rollbacks, marker updates, and the Storage & Uninstall Cleanup Wizard fully support hardlink-backed profile mods without touching shared files in other profiles.
+
 ## v3.2.0 (2026-12-23)
 - **Guided JRE Assistant With Build-Specific Recommendations:** Find, verify, and download official Java runtimes (SHA-256 checked, live progress) straight from `TUNING`, `Settings -> Launcher`, or Profile Wizard Step 1 (returning straight to Step 1 with your chosen runtime). Era tabs show exact requirements at a glance: **Build `42.13.0+` (incl. `42.23`)** strictly requires Java 25 (**GraalVM 25**, full JVM tuning & `pzopt`); **Build `41.78`** recommends **GraalVM 25**, **Eclipse Temurin 21 LTS** fallback, or **GraalVM 21 LTS** (no `pzopt`); **Retro `B19–B40`** uses **Eclipse Temurin 8** (64-bit for `B34–B40`, 64-/32-bit for `<= B29`).
 - **Retro Build Live Log & Active Process Monitoring (`B19–B40`):** Historical builds like Build 19 now stream console output directly into **`LIVE LOG`** and report real Active status, CPU, RAM, and Disk I/O inside SpiffoLab CC — with automatic safe memory caps for 32-bit Java 8.
