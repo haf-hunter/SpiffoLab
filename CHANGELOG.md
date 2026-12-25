@@ -5,6 +5,10 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.3.1 (2026-12-25)
+- **Hotfix — Smart Load Order Crash Fixed:** Fixed a startup crash when opening **Smart Load Order** in the `v3.3.0` release build (`TypeLoadException: Method 'CompareTo' in type 'a'`).
+- **Automated Release-Binary Verification:** Added automatic release-assembly checks (`GetTypes`, interface-map integrity, and a `Smart Load Order` smoke check) so obfuscation issues are caught before release.
+
 ## v3.3.0 (2026-12-25)
 - **Smart Load Order & Custom Rules:** Automatically sort your active mods using dependencies (`require`, `loadAfter`/`loadBefore`), 11 categories, cycle/conflict detection, dry-run diff preview, and 1-click rollback via `default_txt_backups/`. Save your own ordering decisions globally or per profile, and import/export existing rules straight from **Mod Load Order Sorter [B42]** (`3423660713` `sorting_rules.txt`), vanilla modlist presets (`pz_modlist_settings.cfg`), or `.slbundle.json` bundles.
 - **Complete Setup Transfer (Built for Build Pauses & Updates):** Save your entire active setup as a **Mod Collection** or **Server Bundle** — including exact load order, sorting rules, in-game mod settings (`Lua/` & `mod_storage/`, including `.lua` configs with explicit trust notice & opt-out), and sandbox presets — and load the complete package into a fresh profile in the Profile Wizard. Sit out updates safely during a build pause, or move your entire setup onto a new game build in minutes without rebuilding from scratch.
