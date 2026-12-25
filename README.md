@@ -22,6 +22,7 @@ SpiffoLab CC puts your entire Project Zomboid setup under one roof: protect long
 | Guessing which mod is tanking your FPS or causing stutter | **Live GPU/VRAM Monitor, Mod-Radar & 1-Click Tuning** — spot heavy mods and smooth out stutter |
 | Stuck with one setup and mandatory Steam client | **25 Game Builds, 1-Click Profiles & Offline Mode** — keep Build 41 (`41.78.21`), `42.22.2`, and `42.23.0` side by side without Steam Offline Mode |
 | Moving between Build `42.23` and `42.22.2` breaks mods or forces risky manual edits across profiles | **Bidirectional `42.23 <-> <= 42.22` Traffic Light & Reversible 1-Click Patch** — scan active mods up or down, patch safely per profile with automatic rollback snapshots, and keep older saves protected |
+| Rebuilding load orders and mod settings from scratch after every build pause or update | **Smart Load Order & Complete Setup Transfer** — save exact load orders, custom rules, in-game mod settings, and sandbox presets as Mod Collections or Server Bundles and move the full package into any new profile in seconds |
 
 ---
 

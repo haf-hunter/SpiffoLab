@@ -5,6 +5,12 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.3.0 (2026-12-25)
+- **Smart Load Order & Custom Rules:** Automatically sort your active mods using dependencies (`require`, `loadAfter`/`loadBefore`), 11 categories, cycle/conflict detection, dry-run diff preview, and 1-click rollback via `default_txt_backups/`. Save your own ordering decisions globally or per profile, and import/export existing rules straight from **Mod Load Order Sorter [B42]** (`3423660713` `sorting_rules.txt`), vanilla modlist presets (`pz_modlist_settings.cfg`), or `.slbundle.json` bundles.
+- **Complete Setup Transfer (Built for Build Pauses & Updates):** Save your entire active setup as a **Mod Collection** or **Server Bundle** — including exact load order, sorting rules, in-game mod settings (`Lua/` & `mod_storage/`, including `.lua` configs with explicit trust notice & opt-out), and sandbox presets — and load the complete package into a fresh profile in the Profile Wizard. Sit out updates safely during a build pause, or move your entire setup onto a new game build in minutes without rebuilding from scratch.
+- **Seamless Game Settings Inheritance:** Newly created isolated profiles now inherit `options.ini`, controls, and template configs directly from your active profile instead of falling back to minimal defaults, while keeping the 0-byte `Workshop` junction pinned to your central Workshop folder.
+- **Help Center Tutorial 16 & Tips:** Added step-by-step **Tutorial 16**, direct **Open Smart Load Order** jump button, FAQ, and tip across `EN / DE / ES / PT`.
+
 ## v3.2.1 (2026-12-25)
 - **Build `42.23+` Central Mod-Store Compatibility Fix (0-Byte NTFS Hardlinks):** All mods linked from the Central Mod-Store into your profiles now use 0-byte NTFS file hardlinks instead of directory junctions — preventing Build `42.23+` prefix errors on mods with tile geometry, depthmaps, or similar assets while keeping zero extra disk usage across profiles.
 - **Automatic Self-Healing for Existing Profiles:** Existing Central Mod-Store links in your profiles are converted automatically on scan or game launch with no manual steps required.
