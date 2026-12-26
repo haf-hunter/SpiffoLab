@@ -5,6 +5,11 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.3.2 (2026-12-26)
+- **Fixed Update Loop on Inactive Workshop Mods:** Mods updated via direct download inside the Workshop folder now stay cleanly recognized as up to date across refreshes and restarts — while genuine newer Workshop updates still appear immediately.
+- **Legacy Workshop Junction Protection:** Existing directory-junction links inside `steamapps\workshop\content\108600` are safely detached before updating so shared Central Mod-Store slots are never overwritten in place.
+- **Build `42.23` Compatibility Safeguards:** Added `nil`/empty filename guards to the Build `42.23` Lua compatibility shim and a new Pre-Flight warning when an active `42.x` mod subfolder is missing `mod.info` (and `common/mod.info`).
+
 ## v3.3.1 (2026-12-25)
 - **Hotfix — Smart Load Order Crash Fixed:** Fixed a startup crash when opening **Smart Load Order** in the `v3.3.0` release build (`TypeLoadException: Method 'CompareTo' in type 'a'`).
 - **Automated Release-Binary Verification:** Added automatic release-assembly checks (`GetTypes`, interface-map integrity, and a `Smart Load Order` smoke check) so obfuscation issues are caught before release.
