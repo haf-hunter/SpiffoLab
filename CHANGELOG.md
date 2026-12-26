@@ -5,6 +5,10 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.3.3 (2026-12-26)
+- **Built-in `ZombieBuddyBridge (ZBB) v1.4.1` (Fixes `zdk` on Build `42.23+`):** Updated the bundled Java bridge to resolve `Prototype.origin` (`ChunkOrigin`) on Build `42.23+` with full fallback for Build `41` and `<= 42.22`, fixed Kahlua `Double` number boxing in `getClosureInfo`, and aligned the in-game watermark and scanner reports to `1.4.1`.
+- **Automatic Safe ZBB Refresh:** Existing SpiffoLab-managed `ZombieBuddy.jar` installations are updated automatically to `v1.4.1` when the game is closed — official signed upstream `ZombieBuddy` and third-party JARs remain untouched.
+
 ## v3.3.2 (2026-12-26)
 - **Fixed Update Loop on Inactive Workshop Mods:** Mods updated via direct download inside the Workshop folder now stay cleanly recognized as up to date across refreshes and restarts — while genuine newer Workshop updates still appear immediately.
 - **Legacy Workshop Junction Protection:** Existing directory-junction links inside `steamapps\workshop\content\108600` are safely detached before updating so shared Central Mod-Store slots are never overwritten in place.
