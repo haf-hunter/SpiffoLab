@@ -5,6 +5,11 @@ For downloads and installation instructions, see [README.md](README.md). For upc
 
 ---
 
+## v3.4.1 (2026-12-29)
+- **Hide Mods & Sub-Modules per Profile (Separate View):** Keep long mod lists tidy by hiding unused mods or optional Workshop sub-modules per profile using the eye icon on any list row, grid tile, inside Mod Details (including directly per row under **Modules in this package**), or in bulk via multi-select. Open the dedicated **`Hidden (N)`** view via the `Filter` menu or clickable toolbar chip to manage hidden entries separately and return items individually or all at once (**`Restore all to main pool`**). Active mods are protected from hiding and automatically return to the main pool if enabled by a dependency, collection, load order preset, or `default.txt`.
+- **1-Click Cleanup for Incomplete Build `42.x` Mod Subfolders:** When a mod contains an incomplete newer `42.x` subfolder missing `mod.info` above a working older fallback folder, the Mod Check report now offers a 1-click profile-local cleanup with an automatic safety snapshot — leaving Steam Workshop and the Central Mod-Store untouched.
+- **Updated Help Center & Tips (`EN / DE / ES / PT`):** Added documentation, tooltips, and curated tips covering both features across all 4 languages.
+
 ## v3.4.0 (2026-12-26)
 - **Streamlined UI/UX & Faster Workflows Across All Tabs:** Compact icon navigation with expanding active pills, context-sensitive **Simple / Expert** toggle (shown only where modes differ), traffic-light **ZBB** header pill (visible while the game is running), collapsible/compact **Live Metrics**, and a unified bottom **Activity Bar** with live progress and history for downloads, scans, and file actions.
 - **Cover Grid View, Bundled Filters & Multi-Select Batch Actions (`LAUNCHER`):** Switch seamlessly between list and virtualized cover-grid view, access status filters and sorting in one `Filter` menu, collapse Workshop Discovery for full-width mod management, and long-press (or click the select icon + `Shift+Click`) to batch-enable, disable, update, lock/unlock, add to collections, or delete multiple mods at once.
